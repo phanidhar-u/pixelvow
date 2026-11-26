@@ -1,0 +1,25 @@
+{
+  "input_size": 384,
+  "num_samples": 16,
+  "pytorch_fp32": {
+    "size_mb": 2.45,
+    "mean_latency_ms": 134.62,
+    "p95_latency_ms": 167.94,
+    "iou": 0.4051,
+    "f1": 0.5766
+  },
+  "onnx_fp32": {
+    "size_mb": 2.36,
+    "mean_latency_ms": 80.96,
+    "p95_latency_ms": 92.45,
+    "iou": 0.4051,
+    "f1": 0.5766
+  },
+  "onnx_int8": {
+    "size_mb": 0.75,
+    "mean_latency_ms": 100.23,
+    "p95_latency_ms": 120.04,
+    "iou": 0.4037,
+    "f1": 0.5752
+  }
+}

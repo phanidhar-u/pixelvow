@@ -1,0 +1,42 @@
+[
+  {
+    "id": "tampered_invoice",
+    "filename": "tampered_invoice.jpg",
+    "label": "Forged Invoice (Altered Total)",
+    "ground_truth": "Tampered",
+    "tamper_type": "amount_splice",
+    "path": "assets\\samples\\tampered_invoice.jpg"
+  },
+  {
+    "id": "tampered_salary_slip",
+    "filename": "tampered_salary_slip.jpg",
+    "label": "Forged Salary Slip (Copy-Move)",
+    "ground_truth": "Tampered",
+    "tamper_type": "copy_move",
+    "path": "assets\\samples\\tampered_salary_slip.jpg"
+  },
+  {
+    "id": "tampered_receipt",
+    "filename": "tampered_receipt.jpg",
+    "label": "Forged Receipt (Pasted Signature)",
+    "ground_truth": "Tampered",
+    "tamper_type": "pasted_signature",
+    "path": "assets\\samples\\tampered_receipt.jpg"
+  },
+  {
+    "id": "tampered_id_card",
+    "filename": "tampered_id_card.jpg",
+    "label": "Forged Employee ID (Altered ID)",
+    "ground_truth": "Tampered",
+    "tamper_type": "amount_splice",
+    "path": "assets\\samples\\tampered_id_card.jpg"
+  },
+  {
+    "id": "authentic_invoice",
+    "filename": "authentic_invoice.jpg",
+    "label": "Authentic Invoice (Clean)",
+    "ground_truth": "Authentic",
+    "tamper_type": "authentic",
+    "path": "assets\\samples\\authentic_invoice.jpg"
+  }
+]
