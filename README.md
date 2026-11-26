@@ -1,10 +1,10 @@
-# 🔍 PixelVow — Real-Time Document Forgery & Tampering Localization Engine
+# PixelVow — Real-Time Document Forgery & Tampering Localization Engine
 
 PixelVow is a production-grade computer vision forensics & semantic segmentation system that detects digitally altered documents (invoices, salary slips, bank receipts, and employee IDs) in **<200ms on CPU**, localizes tampered regions at the pixel level, and outputs a structured JSON risk report with OCR/consistency checks.
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```mermaid
 flowchart LR
@@ -36,7 +36,7 @@ flowchart LR
 
 ---
 
-## 📊 Measured CPU Benchmark Results
+## Measured CPU Benchmark Results
 
 Benchmarked on CPU (`384x384` dual-stream input, `artifacts/benchmark_results.json`):
 
@@ -50,7 +50,7 @@ Benchmarked on CPU (`384x384` dual-stream input, `artifacts/benchmark_results.js
 
 ---
 
-## 🚀 Quickstart
+## Quickstart
 
 ### 1. Install Dependencies
 ```bash
@@ -94,7 +94,7 @@ docker run -p 8000:8000 pixelvow:latest
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 ```text
 ├── pixelvow/
 │   ├── forensics.py        # PDF rendering, ELA, and 3-channel SRM noise residuals
